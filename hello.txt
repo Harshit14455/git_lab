@@ -1,3 +1,4 @@
-welcome to git
-learning git basics
-this line os from main branch
+Welcome to Git
+Learning Git basics
+This line is from MAIN branch.
+This line is from CONFLICT branch.
